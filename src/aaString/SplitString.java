@@ -1,6 +1,6 @@
 package aaString;
 
-import my.Ztest;
+
 
 public class SplitString {
 	
