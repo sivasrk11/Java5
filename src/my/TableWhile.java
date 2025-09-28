@@ -1,14 +1,11 @@
-package my3;
+package my;
 
 public class TableWhile {
 	public static void main(String[] args) {
-		
-		int n=2;
-		int s; int i=1;
-		
+		int i=1;
+
 		while (i<=10) {
-			s=i*n;
-			System.out.println(i+"*"+n+"="+s);
+			System.out.println(i+"*2="+i*2);
 			i++;
 		}
 	}

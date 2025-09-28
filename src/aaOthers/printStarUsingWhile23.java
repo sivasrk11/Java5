@@ -1,6 +1,6 @@
 package aaOthers;
 
-public class printStar23 {
+public class printStarUsingWhile23 {
 	public static void main(String [] args) {
 		int i=1,j=1,rows=6;
 		

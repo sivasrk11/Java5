@@ -1,4 +1,4 @@
-package aaString;
+package strings;
 
 public class splitTheString {
 	 public static void main(String []args){

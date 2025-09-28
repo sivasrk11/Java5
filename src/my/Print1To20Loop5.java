@@ -1,6 +1,6 @@
 /* Print number 1 to 20 except multiple of 2 & 3   */
 
-package my3;
+package my;
 
 public class Print1To20Loop5 {
 	public static void main(String[] args) {

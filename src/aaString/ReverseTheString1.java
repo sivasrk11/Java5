@@ -21,8 +21,8 @@ public class ReverseTheString1 {
 		
 		// inbuilt functions
 		
-		StringBuffer a=new StringBuffer("power the street");
-		System.out.println(a.reverse());
+		StringBuffer a=new StringBuffer("power the street").reverse();
+		System.out.println(a);
 		
 		String c="this is the way";
 		

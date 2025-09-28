@@ -2,7 +2,7 @@ package aaOthers;
 
 import java.util.Scanner;
 
-public class armstrong7 {
+public class armstrong8 {
 	public static void main(String[] args) {      //  1634=1^4+6^4+3^4+4^4=1634---- armstrong number
 		
 		Scanner s=new Scanner(System.in);

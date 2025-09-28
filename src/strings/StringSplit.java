@@ -3,7 +3,7 @@ package strings;
 public class StringSplit {
 	
 	public void split() {
-		String a="this is the way";
+		String a="this is the ways";
 		
 		String [] s=a.split(" ");
 		

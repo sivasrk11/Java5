@@ -1,4 +1,4 @@
-package my3;
+package my;
 
 public class ForSumNaturalNumbers {
 	public static void main(String[] args) {

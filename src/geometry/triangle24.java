@@ -1,6 +1,6 @@
 /* program to check whether it is an equilateral, isosceles or scalene triangle       */
 
-package aaOthers;
+package geometry;
 import java.util.Scanner;
 
 public class triangle24 {

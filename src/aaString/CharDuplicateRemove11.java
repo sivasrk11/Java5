@@ -4,11 +4,11 @@ public class CharDuplicateRemove11 {
 
 	public static void main(String[] args) {
 		//String input = "ababcabc";
-		String input = "ssiivvaa";
+		String str = "ssiivvaa";
 		//StringBuilder output = new StringBuilder();
 		StringBuffer output=new StringBuffer();
 
-		for (char ch : input.toCharArray()) {
+		for (char ch : str.toCharArray()) {
 			if (output.indexOf(String.valueOf(ch)) == -1) { // Check if character is already added
 				output.append(ch);
 			}

@@ -1,10 +1,10 @@
-package my2;
+package my;
 
 public class ElseIf {
 
 	public static void main(String[] args) {
 
-		int mark=79; 
+		int mark=35; 
 		if (mark < 35) {
 			System.out.println("fail");
 		}

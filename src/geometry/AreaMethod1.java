@@ -3,7 +3,7 @@ First method named as 'setDim' takes length and breadth of rectangle as paramete
 the second method named as 'getArea' returns the area of the rectangle. 
 Length and breadth of rectangle are entered through keyboard */
 
-package sample;
+package geometry;
 import java.util.Scanner;
 
 public class AreaMethod1 {

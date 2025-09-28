@@ -9,7 +9,7 @@ public class ReverseEvenIndex4 {
 		
 		String [] arr=input.split(" ");
 		
-		for(int i=0;i<arr.length;i++){
+		for(int i=1;i<arr.length;i++){
 		    if(i%2==0){   // && i!=0
 		        arr[i]=new StringBuilder(arr[i]).reverse().toString();
 		    }

@@ -1,4 +1,4 @@
-package my3;
+package my;
 
 import java.util.Scanner;
 

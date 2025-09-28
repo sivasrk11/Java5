@@ -1,6 +1,6 @@
 /* Last digit checker  */
 
-package my2;
+package my;
 import java.util.Scanner;
 
 public class LastDigitChecker {

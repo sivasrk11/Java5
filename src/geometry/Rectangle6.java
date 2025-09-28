@@ -2,7 +2,7 @@
 by creating a class named 'Rectangle' with a method named 'Area' which returns the area and length and 
 breadth passed as parameters to its constructor.*/
 
-package sample;
+package geometry;
 
 public class Rectangle6 {
 	int B,H,area;

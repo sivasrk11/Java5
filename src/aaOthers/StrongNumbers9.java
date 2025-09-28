@@ -1,6 +1,6 @@
 package aaOthers;
 
-public class StrongNumbers8 {
+public class StrongNumbers9 {
 	public static void main(String [] args) {
 		
 		int num=145,tot=0;	

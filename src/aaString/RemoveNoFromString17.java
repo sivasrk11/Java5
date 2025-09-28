@@ -7,7 +7,7 @@ public class RemoveNoFromString17 {
 
 		int tot=1;
 		String a = name.replaceAll("\\D+", ""); 
-		System.out.println(a);
+		System.out.println("A: "+a);
 
 		int n=Integer.parseInt(a);
 

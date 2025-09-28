@@ -1,6 +1,6 @@
 package aaString;
 
-
+// remove duplicates
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 

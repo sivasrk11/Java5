@@ -6,7 +6,7 @@ public class allign {
         
        System.out.println(str.substring(0)); //
 //        System.out.println("");
-       System.out.println(str.substring(0,9)); //
+       System.out.println(str.substring(0,8)); //
 //       System.out.println("");
        System.out.println(str.substring(1,8)); //
               

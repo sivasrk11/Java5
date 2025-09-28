@@ -8,11 +8,11 @@ public class FindPositionChar9 {
 		
 		Scanner s=new Scanner(System.in);
 		System.out.println("Enter the char: ");
-		char given=s.next().charAt(0);
+		char ch=s.next().charAt(0);
 		
-		given=Character.toLowerCase(given);
+		ch=Character.toLowerCase(ch);
 		
-		int ascii=given;
+		int ascii=ch;
 		System.out.println(ascii);
 		
 		int position=ascii-96;                          // for caps starts at- 65, lowercase starts at- 97

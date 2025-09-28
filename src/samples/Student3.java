@@ -2,7 +2,7 @@
 respectively by creating two objects of class 'Student'.
 */ 
 
-package sample;
+package samples;
 
 public class Student3 {
 	int roll_number,phone_number;

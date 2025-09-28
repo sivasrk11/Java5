@@ -1,6 +1,6 @@
 package aaOthers;
 
-public class SwapTwoNumbers9 {
+public class SwapTwoNumbers7 {
 	
 	int a=10;
 	int b=20;
@@ -26,7 +26,7 @@ public class SwapTwoNumbers9 {
 	}
 	
 	public static void main (String [] args) {
-		SwapTwoNumbers9 A=new SwapTwoNumbers9();
+		SwapTwoNumbers7 A=new SwapTwoNumbers7();
 		A.withThird();
 		System.out.println("");
 		A.withoutThird();

@@ -1,7 +1,7 @@
-package my2;
+package my;
 import java.util.*; 
 
-class DisplayDay   
+class AddNumber  
 {  
 	public static void main(String[] args)  
 	{  

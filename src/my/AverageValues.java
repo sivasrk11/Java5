@@ -1,6 +1,6 @@
 /*  Get the data from the user to do average        */
 
-package my3;
+package my;
 import java.util.Scanner;
 
 public class AverageValues {

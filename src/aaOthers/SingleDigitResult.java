@@ -6,7 +6,7 @@ public class SingleDigitResult {
 	public void method1() {
 		int a=1999987;
 
-		while(a>=10) {
+		while(a>10) {
 			int sum=0;
 			while(a>0) {
 				int b=a%10;
