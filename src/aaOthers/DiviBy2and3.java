@@ -4,7 +4,7 @@ package aaOthers;
 
 public class DiviBy2and3 {
 	public static void main(String[] args) {
-		int a,b;
+		//int a,b;
 		int n=12;
 
 		if(n%2==0) {

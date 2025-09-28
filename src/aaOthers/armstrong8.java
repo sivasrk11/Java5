@@ -31,6 +31,7 @@ public class armstrong8 {
         else{
              System.out.println("not a Armstrong number");
         }
+        s.close();
      
     }
 }
