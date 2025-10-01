@@ -3,7 +3,7 @@ package regex;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-public class Example1 {
+public class Eg{
 
 	public static void main(String[] args) {
 		String text = "The dog is barking.";
